@@ -11,6 +11,7 @@ keeping the connection alive.
 | Notifications | Shows a persistent notification so Android keeps the service running. |
 | Foreground service | Keeps the connection alive in the background. |
 | Network access | Connects to the OTPocket server. |
+| Install apps | Installs new versions of this app when you tap **Install update**. Needed to go live. |
 
 ## Battery optimization
 

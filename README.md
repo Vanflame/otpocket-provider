@@ -16,9 +16,6 @@ device on your OTPocket account and forwards incoming SMS to it.
 
 </div>
 
-> **Version 1.1.0 is coming soon.** The screenshots and features on this page
-> are from 1.1.0. The current download is 1.0.1, which looks and behaves differently.
-
 <table>
   <tr>
     <td width="33%"><img src="docs/assets/home.png" alt="Home screen while live"></td>
