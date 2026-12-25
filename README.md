@@ -35,7 +35,7 @@ device on your OTPocket account and forwards incoming SMS to it.
 | --- | --- |
 | **SMS forwarding** | Messages reach your account while the app is open or closed, and are retried after a lost connection |
 | **SIM control** | Carrier, signal and number for each slot, with a switch to leave a SIM out |
-| **Earnings** | Available credits, recent earnings and activity |
+| **Earnings** | Available credits, recent earnings and activity, and what each of your devices and SIMs has earned |
 | **Health warnings** | A notice on Home when something can stop forwarding |
 | **Stay awake** | A dim clock on a black screen while you are live |
 | **Updates** | New versions download in the app, with what changed |
