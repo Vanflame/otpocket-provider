@@ -1,0 +1,11 @@
+# Release history
+
+| When | Version | What changed |
+| --- | --- | --- |
+| November 2025 | | The OTPocket Provider app was started |
+| December 2025 | 1.0.1 | First signed release: activate a device, forward SMS, see earnings |
+| 25 December 2026 | 1.1.0 | New design with light and dark themes, more reliable forwarding, faster reconnect, SIM handling and updates inside the app |
+
+Downloads are on the [Releases](https://github.com/Vanflame/otpocket-provider/releases)
+page. Versions were first published there on 25 December 2026; earlier dates
+were added to this history on that day.

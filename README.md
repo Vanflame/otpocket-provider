@@ -85,3 +85,7 @@ Screenshots use demo data.
 
 Open an [issue](https://github.com/Vanflame/otpocket-provider/issues) if you run
 into a problem. Do not include your activation token, phone number or messages.
+
+## History
+
+See the [release history](HISTORY.md).
